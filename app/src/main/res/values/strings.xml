@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">buttontextjava</string>
+    <string name="mega_sena">MEGA-SENA</string>
+    <string name="gerar_n_meros">GERAR NÚMEROS</string>
+    <string name="limpar">LIMPAR</string>
+</resources>

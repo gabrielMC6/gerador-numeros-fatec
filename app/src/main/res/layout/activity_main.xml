@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mega_sena"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.1"
+        app:layout_constraintBottom_toTopOf="@+id/n2" />
+
+    <TextView android:id="@+id/n1" android:layout_width="60dp" android:layout_height="60dp" android:gravity="center" android:textSize="20sp" android:background="#E0E0E0"
+        app:layout_constraintBottom_toTopOf="@+id/n4" app:layout_constraintEnd_toStartOf="@+id/n2" app:layout_constraintHorizontal_chainStyle="spread" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/titulo" />
+
+    <TextView android:id="@+id/n2" android:layout_width="60dp" android:layout_height="60dp" android:gravity="center" android:textSize="20sp" android:background="#E0E0E0"
+        app:layout_constraintBottom_toTopOf="@+id/n5" app:layout_constraintEnd_toStartOf="@+id/n3" app:layout_constraintStart_toEndOf="@+id/n1" app:layout_constraintTop_toBottomOf="@id/titulo" />
+
+    <TextView android:id="@+id/n3" android:layout_width="60dp" android:layout_height="60dp" android:gravity="center" android:textSize="20sp" android:background="#E0E0E0"
+        app:layout_constraintBottom_toTopOf="@+id/n6" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@+id/n2" app:layout_constraintTop_toBottomOf="@id/titulo" />
+
+    <TextView android:id="@+id/n4" android:layout_width="60dp" android:layout_height="60dp" android:gravity="center" android:textSize="20sp" android:background="#E0E0E0"
+        app:layout_constraintBottom_toTopOf="@+id/btnJogar" app:layout_constraintEnd_toStartOf="@+id/n5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@+id/n1" />
+
+    <TextView android:id="@+id/n5" android:layout_width="60dp" android:layout_height="60dp" android:gravity="center" android:textSize="20sp" android:background="#E0E0E0"
+        app:layout_constraintBottom_toTopOf="@+id/btnJogar" app:layout_constraintEnd_toStartOf="@+id/n6" app:layout_constraintStart_toEndOf="@+id/n4" app:layout_constraintTop_toBottomOf="@+id/n2" />
+
+    <TextView android:id="@+id/n6" android:layout_width="60dp" android:layout_height="60dp" android:gravity="center" android:textSize="20sp" android:background="#E0E0E0"
+        app:layout_constraintBottom_toTopOf="@+id/btnJogar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@+id/n5" app:layout_constraintTop_toBottomOf="@+id/n3" />
+
+    <Button
+        android:id="@+id/btnJogar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/gerar_n_meros"
+        app:layout_constraintBottom_toTopOf="@+id/btnLimpar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/n5" />
+
+    <Button
+        android:id="@+id/btnLimpar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/limpar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
